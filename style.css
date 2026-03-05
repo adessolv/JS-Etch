@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin+Sketch:wght@400;700&family=Staatliches&display=swap');
+
+body {
+    background-color: #161615;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    justify-content: center;
+    display: flex;
+    text-align: center;
+}
+
+.content {
+    padding: 1rem;
+}
+
+.header_wrapper {
+    display: flex;
+    justify-content: space-around;
+    margin-top: -132px;
+    text-shadow: 0px 1px 2px rgba(0,0,0,0.6);
+}
+
+.header_etch {
+    color: #E9C64B;
+    font-family: 'Cabin Sketch', cursive;
+    font-size: 3rem;
+    text-align: center;
+}
+
+.canvas_wrapper {
+    border: 120px solid #C8020B;
+    border-radius: 30px;
+    box-shadow: 0px 7px 4px rgba(255, 255, 255, 0.6);
+}
+
+canvas {
+    background: #CAD4D6;
+    box-shadow: 0px -3px 4px rgba(0,0,0, 0.6);
+    margin-bottom: -4px;
+    width: 800px;
+    height: 450px;
+}
+
+.knobs_wrapper {
+    display: flex;
+    justify-content: space-between;
+    margin-top: -114px;
+    z-index: 10;
+}
+
+.knob {
+    background-color: #CAD4D6;
+    border-radius: 50%;
+    box-shadow: 1px 2px 7px rgba(#000,0.6);
+    display: inline-block;
+    height: 80px;
+    width: 80px;
+  }
+
+.knob1 {
+    margin-left: 20px;
+    box-shadow: 1px 2px 7px rgba(0,0,0,0.5);
+}
+
+.knob2 {
+    margin-right: 20px;
+    box-shadow: 1px 2px 7px rgba(0,0,0,0.5);
+}
+
+.shake {
+    color: rgb(37, 35, 35);
+    border-radius: 20px;
+    border-color: #8b8b89;
+    font-family: 'Staatliches', cursive;
+    font-size: 30px;
+    font-weight: 800;
+    height: auto;
+    padding: .75rem 1.8rem;
+    margin-top: 16px;
+}
